@@ -4,7 +4,7 @@ Full compromise of the VulnHub **BlueMoon: 2021** machine, from initial recon to
 
 | | |
 |---|---|
-| **Author** | Sara Ayra |
+| **Author** |Sara Ayra Binti Sh Ahmad Zakie 52215125545|
 | **Module** | IKB21403 Vulnerability Analysis, Week 3 practical |
 | **Target** | BlueMoon: 2021 (VulnHub) |
 
