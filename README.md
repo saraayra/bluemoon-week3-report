@@ -4,7 +4,7 @@ Full compromise of the VulnHub **BlueMoon: 2021** machine, from initial recon to
 
 | | |
 |---|---|
-| **Author** |Sara Ayra Binti Sh Ahmad Zakie 52215125545|
+| **Author** | Sara Ayra Binti Sh Ahmad Zakie |
 | **Module** | IKB21403 Vulnerability Analysis, Week 3 practical |
 | **Target** | BlueMoon: 2021 (VulnHub) |
 
@@ -37,7 +37,7 @@ Both machines were on the same network, so Kali could reach BlueMoon directly. A
 
 ## Objective
 
-System hacking, as covered in the Week 3 material, follows reconnaissance, scanning, gaining access, privilege escalation, maintaining access and clearing tracks. This exercise focused on BlueMoon and documents the main steps used to reach root.
+System hacking, as covered in the Week 3 material, follows reconnaissance, scanning, gaining access and privilege escalation. This exercise focused on BlueMoon and documents the main steps used to reach root.
 
 ## 1. Reconnaissance and port scanning
 
@@ -63,7 +63,7 @@ The web server on port 80 displayed a BlueMoon-themed welcome page.
 
 ![BlueMoon web page reachable on port 80](screenshots/02-web-port80.png)
 
-A hidden path, `/hidden_text`, returned a maintenance-style page instead of a 404:
+While enumerating the web server, the path `/hidden_text` was found to return a maintenance-style page instead of a 404:
 
 ```bash
 curl -s http://192.168.100.177/hidden_text
@@ -193,7 +193,7 @@ uid=0(root) gid=0(root) ...
 
 ## Conclusion
 
-The BlueMoon lab demonstrated a full system-hacking chain: the open web service led to a hidden resource, the hidden resource led to a QR code with FTP information, the FTP files led to SSH access, and local permissions eventually led to root. Small recoverable mistakes — re-fetching the password list before Hydra could use it, installing `zbar-tools` before decoding the QR code — were part of the normal process. The exercise was completed in the intended controlled lab environment.
+The BlueMoon lab demonstrated a system-hacking chain from initial access to root: the open web service led to a hidden resource, the hidden resource led to a QR code with FTP information, the FTP files led to SSH access, and local permissions eventually led to root. Small recoverable mistakes — re-fetching the password list before Hydra could use it, installing `zbar-tools` before decoding the QR code — were part of the normal process. The exercise was completed in the intended controlled lab environment.
 
 ## References
 
